@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/chapter-01/" />
+  <Folder Name="/chapter-01/src/">
+    <Project Path="chapter-01/src/ConnectingToRedis/ConnectingToRedis.csproj" />
+  </Folder>
+  <Folder Name="/chapter-01/tests/">
+    <Project Path="chapter-01/tests/ConnectingToRedis.Tests/ConnectingToRedis.Tests.csproj" />
+  </Folder>
+</Solution>

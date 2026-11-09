@@ -1,0 +1,21 @@
+# Start a Redis server for the samples: docker compose up -d
+# To run the same code on Valkey or Garnet instead, start one of the other profiles:
+#   docker compose --profile valkey up -d valkey
+#   docker compose --profile garnet up -d garnet
+services:
+  redis:
+    image: redis:8
+    ports:
+      - "6379:6379"
+
+  valkey:
+    image: valkey/valkey:9
+    profiles: [valkey]
+    ports:
+      - "6379:6379"
+
+  garnet:
+    image: ghcr.io/microsoft/garnet:latest
+    profiles: [garnet]
+    ports:
+      - "6379:6379"

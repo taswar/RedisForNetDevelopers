@@ -1,0 +1,27 @@
+name: build
+
+on:
+  push:
+    branches: [ "master" ]
+  pull_request:
+    branches: [ "master" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Set up .NET
+      uses: actions/setup-dotnet@v4
+      with:
+        global-json-file: global.json
+
+    - name: Build
+      run: dotnet build RedisForDotNetDevelopers.slnx --configuration Release
+
+    # Integration tests start Redis 8, Valkey and Garnet with Testcontainers,
+    # using the Docker engine that GitHub's Ubuntu runners already have.
+    - name: Test against Redis, Valkey and Garnet
+      run: dotnet test --solution RedisForDotNetDevelopers.slnx --configuration Release --no-build
