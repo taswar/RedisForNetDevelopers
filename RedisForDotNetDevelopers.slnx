@@ -13,6 +13,13 @@
   <Folder Name="/chapter-02/tests/">
     <Project Path="chapter-02/tests/StringsAndCounters.Tests/StringsAndCounters.Tests.csproj" />
   </Folder>
+  <Folder Name="/chapter-03/" />
+  <Folder Name="/chapter-03/src/">
+    <Project Path="chapter-03/src/Hashes/Hashes.csproj" />
+  </Folder>
+  <Folder Name="/chapter-03/tests/">
+    <Project Path="chapter-03/tests/Hashes.Tests/Hashes.Tests.csproj" />
+  </Folder>
   <Folder Name="/shared/">
     <Project Path="shared/RedisTestSupport/RedisTestSupport.csproj" />
   </Folder>

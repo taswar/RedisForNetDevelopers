@@ -62,7 +62,7 @@ dotnet test --filter-not-trait "Category=Integration"
 | | **Part 1 — Foundations** | |
 | 1 | [Connecting to Redis from .NET 11](chapter-01/chapter-01-connecting-to-redis.md) | ✅ Draft |
 | 2 | [Strings and counters](chapter-02/chapter-02-strings-and-counters.md) | ✅ Draft |
-| 3 | Hashes, with per-field expiration | Planned |
+| 3 | [Hashes, with per-field expiration](chapter-03/chapter-03-hashes.md) | ✅ Draft |
 | 4 | Lists | Planned |
 | 5 | Sets | Planned |
 | 6 | Sorted sets and leaderboards | Planned |
