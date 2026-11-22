@@ -7,6 +7,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\ConnectingToRedis\ConnectingToRedis.csproj" />
+    <ProjectReference Include="..\..\..\shared\RedisTestSupport\RedisTestSupport.csproj" />
   </ItemGroup>
 
   <ItemGroup>
@@ -14,7 +15,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Testcontainers" />
     <PackageReference Include="xunit.v3" />
   </ItemGroup>
 

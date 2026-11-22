@@ -6,4 +6,14 @@
   <Folder Name="/chapter-01/tests/">
     <Project Path="chapter-01/tests/ConnectingToRedis.Tests/ConnectingToRedis.Tests.csproj" />
   </Folder>
+  <Folder Name="/chapter-02/" />
+  <Folder Name="/chapter-02/src/">
+    <Project Path="chapter-02/src/StringsAndCounters/StringsAndCounters.csproj" />
+  </Folder>
+  <Folder Name="/chapter-02/tests/">
+    <Project Path="chapter-02/tests/StringsAndCounters.Tests/StringsAndCounters.Tests.csproj" />
+  </Folder>
+  <Folder Name="/shared/">
+    <Project Path="shared/RedisTestSupport/RedisTestSupport.csproj" />
+  </Folder>
 </Solution>

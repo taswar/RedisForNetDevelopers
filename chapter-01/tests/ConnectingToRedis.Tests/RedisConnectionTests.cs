@@ -1,3 +1,4 @@
+using RedisTestSupport;
 using StackExchange.Redis;
 
 namespace ConnectingToRedis.Tests;

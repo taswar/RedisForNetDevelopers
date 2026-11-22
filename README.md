@@ -61,7 +61,7 @@ dotnet test --filter-not-trait "Category=Integration"
 |---|---------|--------|
 | | **Part 1 — Foundations** | |
 | 1 | [Connecting to Redis from .NET 11](chapter-01/chapter-01-connecting-to-redis.md) | ✅ Draft |
-| 2 | Strings and counters | Planned |
+| 2 | [Strings and counters](chapter-02/chapter-02-strings-and-counters.md) | ✅ Draft |
 | 3 | Hashes, with per-field expiration | Planned |
 | 4 | Lists | Planned |
 | 5 | Sets | Planned |
@@ -84,7 +84,7 @@ dotnet test --filter-not-trait "Category=Integration"
 | 19 | Vector search and semantic caching | Planned |
 | | **Part 5 — Running Redis** | |
 | 20 | Redis, Valkey or Garnet: compatibility and benchmarks | Planned |
-| 21 | Redis in the cloud: Azure Managed Redis and AWS ElastiCache | Planned |
+| 21 | Redis in the cloud: Azure Managed Redis, AWS ElastiCache and MemoryDB, Google Memorystore | Planned |
 
 ## Classic Edition (2015–2017)
 

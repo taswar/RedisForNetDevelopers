@@ -1,12 +1,20 @@
 using DotNet.Testcontainers.Builders;
 using DotNet.Testcontainers.Containers;
+using Xunit;
 
-namespace ConnectingToRedis.Tests;
+namespace RedisTestSupport;
 
 /// <summary>
-/// Starts Redis, Valkey and Garnet in containers once for the whole test run,
-/// so every sample is checked against all three servers.
+/// Starts Redis, Valkey and Garnet in containers once per test run,
+/// so every chapter's code is checked against all three servers.
 /// </summary>
+/// <remarks>
+/// Each test project declares its own collection definition for this fixture:
+/// <code>
+/// [CollectionDefinition("Redis servers")]
+/// public sealed class RedisServersCollection : ICollectionFixture&lt;RedisServers&gt; { }
+/// </code>
+/// </remarks>
 public sealed class RedisServers : IAsyncLifetime
 {
     public static readonly IReadOnlyDictionary<string, string> Images = new Dictionary<string, string>
@@ -25,6 +33,7 @@ public sealed class RedisServers : IAsyncLifetime
             .WithWaitStrategy(Wait.ForUnixContainer().UntilInternalTcpPortIsAvailable(RedisPort))
             .Build());
 
+    /// <summary>The server names, for <c>[MemberData]</c> on a <c>[Theory]</c>.</summary>
     public static TheoryData<string> Names => new(Images.Keys);
 
     /// <summary>A connection string for the named server, for example <c>127.0.0.1:49153</c>.</summary>
@@ -44,10 +53,4 @@ public sealed class RedisServers : IAsyncLifetime
             await container.DisposeAsync();
         }
     }
-}
-
-[CollectionDefinition(Name)]
-public sealed class RedisServersCollection : ICollectionFixture<RedisServers>
-{
-    public const string Name = "Redis servers";
 }
