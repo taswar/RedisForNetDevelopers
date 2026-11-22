@@ -1,10 +1,10 @@
 # Redis for .NET Developers
-## 2027 Edition — C# and .NET 10
+## 2027 Edition — C# and .NET 11
 
 > A free ebook and sample repo for .NET developers who want to use Redis properly: caching, counters, leaderboards, messaging, streams, and vector search for AI features. Every chapter has runnable C# code and tests that run against Redis, Valkey and Garnet.
 
 [![Build](https://github.com/taswar/RedisForNetDevelopers/actions/workflows/dotnet.yml/badge.svg)](https://github.com/taswar/RedisForNetDevelopers/actions/workflows/dotnet.yml)
-![.NET 10](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet&logoColor=white)
+![.NET 11](https://img.shields.io/badge/.NET-11.0-512BD4?logo=dotnet&logoColor=white)
 ![Redis 8](https://img.shields.io/badge/Redis-8-DC382D?logo=redis&logoColor=white)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-yellow.svg)](LICENSE)
 [![Book: CC BY-NC 4.0](https://img.shields.io/badge/Book-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE-BOOK)
@@ -31,7 +31,7 @@ dotnet run
 
 ## Prerequisites
 
-- .NET 10 SDK
+- .NET 11 SDK
 - Docker, for the Redis server and the tests
 - An IDE: Visual Studio 2026, VS Code with C# Dev Kit, or Rider
 
@@ -40,7 +40,7 @@ dotnet run
 Each chapter folder has:
 
 - `chapter-NN-<topic>.md`: the chapter text
-- `src/`: a runnable .NET 10 project
+- `src/`: a runnable .NET 11 project
 - `tests/`: tests that run the chapter's code against Redis 8, Valkey 9 and Garnet in containers
 
 Run every test from the repo root with Docker running:
@@ -60,7 +60,7 @@ dotnet test --filter-not-trait "Category=Integration"
 | # | Chapter | Status |
 |---|---------|--------|
 | | **Part 1 — Foundations** | |
-| 1 | [Connecting to Redis from .NET 10](chapter-01/chapter-01-connecting-to-redis.md) | ✅ Draft |
+| 1 | [Connecting to Redis from .NET 11](chapter-01/chapter-01-connecting-to-redis.md) | ✅ Draft |
 | 2 | Strings and counters | Planned |
 | 3 | Hashes, with per-field expiration | Planned |
 | 4 | Lists | Planned |

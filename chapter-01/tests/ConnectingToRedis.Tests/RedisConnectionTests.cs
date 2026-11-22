@@ -62,9 +62,9 @@ public class RedisConnectionIntegrationTests(RedisServers servers)
         var db = redis.GetDatabase();
         var key = $"chapter01:{Guid.NewGuid()}";
 
-        await db.StringSetAsync(key, "Hello from .NET 10", TimeSpan.FromMinutes(5));
+        await db.StringSetAsync(key, "Hello from .NET 11", TimeSpan.FromMinutes(5));
 
-        Assert.Equal("Hello from .NET 10", await db.StringGetAsync(key));
+        Assert.Equal("Hello from .NET 11", await db.StringGetAsync(key));
         var ttl = await db.KeyTimeToLiveAsync(key);
         Assert.NotNull(ttl);
         Assert.InRange(ttl.Value, TimeSpan.FromMinutes(4), TimeSpan.FromMinutes(5));

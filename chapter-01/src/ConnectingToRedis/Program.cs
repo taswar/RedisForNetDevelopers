@@ -24,7 +24,7 @@ var db = multiplexer.GetDatabase();
 var latency = await db.PingAsync();
 Console.WriteLine($"PING took {latency.TotalMilliseconds:F2} ms");
 
-await db.StringSetAsync("chapter01:greeting", "Hello from .NET 10", TimeSpan.FromMinutes(5));
+await db.StringSetAsync("chapter01:greeting", "Hello from .NET 11", TimeSpan.FromMinutes(5));
 var greeting = await db.StringGetAsync("chapter01:greeting");
 Console.WriteLine($"GET chapter01:greeting -> {greeting}");
 

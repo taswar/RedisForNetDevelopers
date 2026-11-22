@@ -1,4 +1,4 @@
-# Chapter 1 — Connecting to Redis from .NET 10
+# Chapter 1 — Connecting to Redis from .NET 11
 
 📥 **Read it offline:** this chapter is part of the free ebook *Redis for .NET Developers (2027 Edition)*, coming soon to Leanpub.
 
@@ -162,7 +162,7 @@ var db = multiplexer.GetDatabase();
 var latency = await db.PingAsync();
 Console.WriteLine($"PING took {latency.TotalMilliseconds:F2} ms");
 
-await db.StringSetAsync("chapter01:greeting", "Hello from .NET 10", TimeSpan.FromMinutes(5));
+await db.StringSetAsync("chapter01:greeting", "Hello from .NET 11", TimeSpan.FromMinutes(5));
 var greeting = await db.StringGetAsync("chapter01:greeting");
 Console.WriteLine($"GET chapter01:greeting -> {greeting}");
 
@@ -201,7 +201,7 @@ dotnet run
 
 ```text
 PING took 0.84 ms
-GET chapter01:greeting -> Hello from .NET 10
+GET chapter01:greeting -> Hello from .NET 11
 Connected to localhost:6379 (Standalone, version 8.x)
 ```
 
@@ -241,9 +241,9 @@ public async Task Set_and_get_round_trip_with_expiry(string server)
     var db = redis.GetDatabase();
     var key = $"chapter01:{Guid.NewGuid()}";
 
-    await db.StringSetAsync(key, "Hello from .NET 10", TimeSpan.FromMinutes(5));
+    await db.StringSetAsync(key, "Hello from .NET 11", TimeSpan.FromMinutes(5));
 
-    Assert.Equal("Hello from .NET 10", await db.StringGetAsync(key));
+    Assert.Equal("Hello from .NET 11", await db.StringGetAsync(key));
     var ttl = await db.KeyTimeToLiveAsync(key);
     Assert.NotNull(ttl);
     Assert.InRange(ttl.Value, TimeSpan.FromMinutes(4), TimeSpan.FromMinutes(5));

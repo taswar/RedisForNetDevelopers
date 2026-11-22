@@ -18,7 +18,7 @@ For a new chapter or a big restructure, open an issue first so we can agree on w
 
 ## Building and testing
 
-You need the .NET 10 SDK and Docker.
+You need the .NET 11 SDK and Docker.
 
 ```bash
 docker compose up -d
