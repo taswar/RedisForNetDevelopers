@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Redis for .NET Developers cover</title>
+<!-- Source of RedisForDotNetDevelopers-Cover.png (1600 x 2400). -->
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1600px; height: 2400px; overflow: hidden; background: #0a0d1c; }
+  svg { display: block; font-family: "Segoe UI", sans-serif; }
+  .black { font-family: "Segoe UI Black", "Segoe UI", sans-serif; font-weight: 900; }
+  .bold { font-weight: 700; }
+  .semi { font-weight: 600; }
+</style>
+</head>
+<body>
+<svg width="1600" height="2400" viewBox="0 0 1600 2400">
+  <defs>
+    <radialGradient id="bg" cx="0.55" cy="0.66" r="0.75">
+      <stop offset="0" stop-color="#1d1f3d"/><stop offset="1" stop-color="#0a0d1c"/>
+    </radialGradient>
+    <linearGradient id="hex" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff6b5e"/><stop offset="1" stop-color="#9c1f3a"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e5483b" stop-opacity="0.95"/><stop offset="1" stop-color="#7a2154" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="cool" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2b3f8f" stop-opacity="0.25"/><stop offset="1" stop-color="#1f9bb8" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="2400" fill="url(#bg)"/>
+
+  <!-- edition badge -->
+  <rect x="140" y="130" width="420" height="76" rx="38" fill="none" stroke="#ff6b5e" stroke-width="3"/>
+  <text x="350" y="180" text-anchor="middle" class="bold" font-size="34" letter-spacing="7" fill="#ff8a80">2027 EDITION</text>
+
+  <!-- title -->
+  <g class="black" fill="#fff">
+    <text x="130" y="470" font-size="250">Redis</text>
+    <text x="130" y="725" font-size="250">for <tspan fill="#ff5f52">.NET</tspan></text>
+    <text x="130" y="980" font-size="250">Developers</text>
+  </g>
+
+  <!-- subtitle -->
+  <rect x="140" y="1090" width="8" height="132" fill="#ff5f52"/>
+  <g class="semi" font-size="46" letter-spacing="3" fill="#c3c7d9">
+    <text x="186" y="1138">FAST, PRACTICAL C# WITH .NET 11,</text>
+    <text x="186" y="1210">REDIS, VALKEY AND GARNET</text>
+  </g>
+
+  <!-- ribbons -->
+  <path d="M-40 1960 C 260 1990, 360 1640, 800 1640 L 800 1790 C 470 1790, 340 2110, -40 2100 Z" fill="url(#warm)"/>
+  <path d="M800 1640 C 1150 1640, 1300 1400, 1660 1390 L 1660 1550 C 1340 1550, 1180 1790, 800 1790 Z" fill="url(#cool)"/>
+
+  <!-- centre: hexagon with a lightning bolt, for in-memory speed -->
+  <polygon points="800,1392 1085,1556 1085,1884 800,2048 515,1884 515,1556" fill="url(#hex)" opacity="0.25"/>
+  <polygon points="800,1452 1033,1586 1033,1854 800,1988 567,1854 567,1586" fill="url(#hex)" stroke="#ff9a8f" stroke-width="4"/>
+  <path d="M845 1545 L 690 1750 L 785 1750 L 745 1900 L 915 1680 L 815 1680 Z" fill="#fff"/>
+
+  <!-- data types -->
+  <g fill="#151a33" stroke-width="4">
+    <rect x="170" y="1400" width="270" height="200" rx="28" stroke="#ff6b5e"/>
+    <rect x="135" y="1690" width="270" height="200" rx="28" stroke="#e8a33d"/>
+    <rect x="300" y="1975" width="270" height="200" rx="28" stroke="#a46cf0"/>
+    <rect x="1160" y="1380" width="270" height="200" rx="28" stroke="#35c4dd"/>
+    <rect x="1195" y="1690" width="270" height="200" rx="28" stroke="#4fd18b"/>
+    <rect x="1030" y="1975" width="270" height="200" rx="28" stroke="#5b8cff"/>
+  </g>
+
+  <g class="bold" font-size="28" letter-spacing="3" text-anchor="middle">
+    <!-- string -->
+    <text x="305" y="1515" class="black" font-size="50" fill="#fff">"k":"v"</text>
+    <text x="305" y="1570" fill="#ff8a80">STRINGS</text>
+    <!-- list -->
+    <g fill="#fff"><rect x="200" y="1735" width="140" height="18" rx="9"/><rect x="200" y="1772" width="140" height="18" rx="9"/><rect x="200" y="1809" width="140" height="18" rx="9"/></g>
+    <text x="270" y="1862" fill="#ffc266">LISTS</text>
+    <!-- set -->
+    <g fill="none" stroke="#fff" stroke-width="9"><circle cx="405" cy="2052" r="46"/><circle cx="465" cy="2052" r="46"/></g>
+    <text x="435" y="2147" fill="#c39bff">SETS</text>
+    <!-- sorted set -->
+    <g fill="#fff"><rect x="1225" y="1462" width="34" height="50" rx="6"/><rect x="1278" y="1420" width="34" height="92" rx="6"/><rect x="1331" y="1444" width="34" height="68" rx="6"/></g>
+    <text x="1295" y="1552" fill="#6fe0f5">SORTED SETS</text>
+    <!-- stream -->
+    <g stroke="#fff" stroke-width="9" fill="#fff"><line x1="1260" y1="1782" x2="1400" y2="1782"/><circle cx="1270" cy="1782" r="16"/><circle cx="1330" cy="1782" r="16"/><circle cx="1390" cy="1782" r="16"/></g>
+    <text x="1330" y="1862" fill="#7fe6ae">STREAMS</text>
+    <!-- vector search -->
+    <g stroke="#fff" stroke-width="9" fill="none"><circle cx="1155" cy="2040" r="40"/><line x1="1184" y1="2070" x2="1220" y2="2106"/></g>
+    <text x="1165" y="2147" fill="#8fb0ff">VECTORS</text>
+  </g>
+
+  <!-- author -->
+  <rect x="140" y="2228" width="8" height="96" fill="#ff5f52"/>
+  <text x="186" y="2268" class="bold" font-size="48" letter-spacing="12" fill="#fff">TASWAR BHATTI</text>
+  <text x="186" y="2320" class="semi" font-size="30" letter-spacing="3" fill="#6fe0f5">LEAD AI &amp; SECURITY CLOUD SOLUTION ARCHITECT</text>
+</svg>
+</body>
+</html>

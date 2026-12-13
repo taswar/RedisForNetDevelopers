@@ -10,6 +10,10 @@
 [![Book: CC BY-NC 4.0](https://img.shields.io/badge/Book-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE-BOOK)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
+<p align="center">
+  <img src="./cover/RedisForDotNetDevelopers-Cover.png" alt="Redis for .NET Developers, 2027 edition ebook cover" width="320"/>
+</p>
+
 The ebook is being written in the open, one part at a time, and will be free on Leanpub.
 
 - 📖 **Blog series:** [Redis for .NET Developers](https://taswar.zeytinsoft.com/category/redis/?utm_source=github&utm_medium=readme&utm_campaign=RedisForNetDevelopers&utm_content=walkthrough)
