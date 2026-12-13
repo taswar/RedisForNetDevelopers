@@ -1,0 +1,61 @@
+<Solution>
+  <Folder Name="/chapter-01/" />
+  <Folder Name="/chapter-01/src/">
+    <Project Path="chapter-01/src/ConnectingToRedis/ConnectingToRedis.csproj" />
+  </Folder>
+  <Folder Name="/chapter-01/tests/">
+    <Project Path="chapter-01/tests/ConnectingToRedis.Tests/ConnectingToRedis.Tests.csproj" />
+  </Folder>
+  <Folder Name="/chapter-02/" />
+  <Folder Name="/chapter-02/src/">
+    <Project Path="chapter-02/src/StringsAndCounters/StringsAndCounters.csproj" />
+  </Folder>
+  <Folder Name="/chapter-02/tests/">
+    <Project Path="chapter-02/tests/StringsAndCounters.Tests/StringsAndCounters.Tests.csproj" />
+  </Folder>
+  <Folder Name="/chapter-03/" />
+  <Folder Name="/chapter-03/src/">
+    <Project Path="chapter-03/src/Hashes/Hashes.csproj" />
+  </Folder>
+  <Folder Name="/chapter-03/tests/">
+    <Project Path="chapter-03/tests/Hashes.Tests/Hashes.Tests.csproj" />
+  </Folder>
+  <Folder Name="/chapter-04/" />
+  <Folder Name="/chapter-04/src/">
+    <Project Path="chapter-04/src/Lists/Lists.csproj" />
+  </Folder>
+  <Folder Name="/chapter-04/tests/">
+    <Project Path="chapter-04/tests/Lists.Tests/Lists.Tests.csproj" />
+  </Folder>
+  <Folder Name="/chapter-05/" />
+  <Folder Name="/chapter-05/src/">
+    <Project Path="chapter-05/src/Sets/Sets.csproj" />
+  </Folder>
+  <Folder Name="/chapter-05/tests/">
+    <Project Path="chapter-05/tests/Sets.Tests/Sets.Tests.csproj" />
+  </Folder>
+  <Folder Name="/chapter-06/" />
+  <Folder Name="/chapter-06/src/">
+    <Project Path="chapter-06/src/SortedSets/SortedSets.csproj" />
+  </Folder>
+  <Folder Name="/chapter-06/tests/">
+    <Project Path="chapter-06/tests/SortedSets.Tests/SortedSets.Tests.csproj" />
+  </Folder>
+  <Folder Name="/chapter-07/" />
+  <Folder Name="/chapter-07/src/">
+    <Project Path="chapter-07/src/HyperLogLogAndBitmaps/HyperLogLogAndBitmaps.csproj" />
+  </Folder>
+  <Folder Name="/chapter-07/tests/">
+    <Project Path="chapter-07/tests/HyperLogLogAndBitmaps.Tests/HyperLogLogAndBitmaps.Tests.csproj" />
+  </Folder>
+  <Folder Name="/chapter-08/" />
+  <Folder Name="/chapter-08/src/">
+    <Project Path="chapter-08/src/Geospatial/Geospatial.csproj" />
+  </Folder>
+  <Folder Name="/chapter-08/tests/">
+    <Project Path="chapter-08/tests/Geospatial.Tests/Geospatial.Tests.csproj" />
+  </Folder>
+  <Folder Name="/shared/">
+    <Project Path="shared/RedisTestSupport/RedisTestSupport.csproj" />
+  </Folder>
+</Solution>

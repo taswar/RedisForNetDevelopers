@@ -1,0 +1,6 @@
+<Project>
+  <!-- The classic samples keep their own package versions, so central package management is off here. -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+</Project>
