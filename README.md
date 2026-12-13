@@ -65,9 +65,9 @@ dotnet test --filter-not-trait "Category=Integration"
 | 3 | [Hashes, with per-field expiration](chapter-03/chapter-03-hashes.md) | ✅ Draft |
 | 4 | [Lists](chapter-04/chapter-04-lists.md) | ✅ Draft |
 | 5 | [Sets](chapter-05/chapter-05-sets.md) | ✅ Draft |
-| 6 | Sorted sets and leaderboards | Planned |
-| 7 | HyperLogLog and bitmaps | Planned |
-| 8 | Geospatial queries | Planned |
+| 6 | [Sorted sets and leaderboards](chapter-06/chapter-06-sorted-sets.md) | ✅ Draft |
+| 7 | [HyperLogLog and bitmaps](chapter-07/chapter-07-hyperloglog-and-bitmaps.md) | ✅ Draft |
+| 8 | [Geospatial queries](chapter-08/chapter-08-geospatial.md) | ✅ Draft |
 | | **Part 2 — Messaging and coordination** | |
 | 9 | Pub/Sub | Planned |
 | 10 | Streams and consumer groups | Planned |

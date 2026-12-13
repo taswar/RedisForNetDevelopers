@@ -34,6 +34,27 @@
   <Folder Name="/chapter-05/tests/">
     <Project Path="chapter-05/tests/Sets.Tests/Sets.Tests.csproj" />
   </Folder>
+  <Folder Name="/chapter-06/" />
+  <Folder Name="/chapter-06/src/">
+    <Project Path="chapter-06/src/SortedSets/SortedSets.csproj" />
+  </Folder>
+  <Folder Name="/chapter-06/tests/">
+    <Project Path="chapter-06/tests/SortedSets.Tests/SortedSets.Tests.csproj" />
+  </Folder>
+  <Folder Name="/chapter-07/" />
+  <Folder Name="/chapter-07/src/">
+    <Project Path="chapter-07/src/HyperLogLogAndBitmaps/HyperLogLogAndBitmaps.csproj" />
+  </Folder>
+  <Folder Name="/chapter-07/tests/">
+    <Project Path="chapter-07/tests/HyperLogLogAndBitmaps.Tests/HyperLogLogAndBitmaps.Tests.csproj" />
+  </Folder>
+  <Folder Name="/chapter-08/" />
+  <Folder Name="/chapter-08/src/">
+    <Project Path="chapter-08/src/Geospatial/Geospatial.csproj" />
+  </Folder>
+  <Folder Name="/chapter-08/tests/">
+    <Project Path="chapter-08/tests/Geospatial.Tests/Geospatial.Tests.csproj" />
+  </Folder>
   <Folder Name="/shared/">
     <Project Path="shared/RedisTestSupport/RedisTestSupport.csproj" />
   </Folder>
